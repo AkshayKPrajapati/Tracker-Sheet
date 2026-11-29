@@ -1,5 +1,7 @@
 # 💰 Personal Expense Tracker
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 A modern Flutter-based personal expense management application for Android. The application connects to an existing Google Form and Google Spreadsheet to display expenses, income, financial summaries, and analytics in real time.
 
 ## 📌 Project Overview
@@ -149,6 +151,7 @@ expense_tracker/
 │
 ├── test/
 ├── pubspec.yaml
+├── LICENSE
 └── README.md
 ```
 
@@ -392,6 +395,10 @@ The main goal is to create a simple, reliable, and premium personal finance appl
 
 The application will use the existing Google Form and Google Spreadsheet without requiring users to change their existing expense submission workflow.
 
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
+
 ---
 
 **Project:** Personal Expense Tracker  
@@ -399,4 +406,5 @@ The application will use the existing Google Form and Google Spreadsheet without
 **Framework:** Flutter  
 **Data Source:** Google Sheets  
 **Input Method:** Google Forms  
-**Access Mode:** Read-only
+**Access Mode:** Read-only  
+**License:** MIT
